@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrôle Serein 2027 — plan de maîtrise sanitaire et registres HACCP</title>
+<meta name="description" content="Générateur hors ligne du plan de maîtrise sanitaire, registres HACCP 2027 datés, tableau des allergènes, affiches et auto-diagnostic pour restaurants, snacks, food trucks et traiteurs. 49 €, paiement unique.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 6.5v8.8c0 7.3 5 13.4 12 14.7 7-1.3 12-7.4 12-14.7V6.5z' fill='%231240e0'/%3E%3Cpath d='m10.5 16.2 4 4 7.2-8' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://muhlasse.github.io/controle-serein/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contrôle Serein 2027 — plan de maîtrise sanitaire et registres HACCP">
+<meta property="og:description" content="Répondez à neuf étapes simples : le générateur rédige le plan de maîtrise sanitaire de votre établissement et produit vos registres HACCP 2027. 49 €, paiement unique.">
+<meta property="og:url" content="https://muhlasse.github.io/controle-serein/">
+<meta property="og:image" content="https://muhlasse.github.io/controle-serein/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light;--bg:#ffffff;--ink:#0b1220;--mut:#4a5368;--blue:#1240e0;--blue-t:#1240e0;--pale:#eef2ff;--line:#d6dcef;--card:#ffffff;--red:#c62d1f;--todo:#fff3b0}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b1220,#e8ecf7);--mut:light-dark(#4a5368,#a9b2c8);
+--blue:#1240e0;--blue-t:light-dark(#1240e0,#8ea6ff);--pale:light-dark(#eef2ff,#11172e);--line:light-dark(#d6dcef,#27304d);
+--card:light-dark(#ffffff,#0f1426);--red:light-dark(#c62d1f,#ff7a6b);--todo:light-dark(#fff3b0,#4a3f00)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-t)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 12px}
+.lead{font-size:18px;color:var(--mut);max-width:66ch}
+section{padding:76px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16.5px;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ffb703;outline-offset:3px}
+.b1{background:#fff;color:var(--blue)}
+.b1:hover{background:#e6ecff}
+.b2{color:#fff;border-color:rgba(255,255,255,.55)}
+.b2:hover{border-color:#fff}
+.b3{background:var(--blue);color:#fff}
+.b3:hover{background:#0d32b8}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);background:light-dark(rgba(255,255,255,.94),rgba(10,13,24,.94));backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:17px;letter-spacing:-.01em}
+.brand svg{flex:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+nav ul a:hover{color:var(--blue-t)}
+nav .btn{min-height:42px;padding:8px 16px;font-size:15px}
+nav .btn{white-space:nowrap}
+@media(max-width:820px){nav ul{display:none}nav .btn{margin-left:auto}}
+@media(max-width:420px){.brand{font-size:15px;gap:7px}nav .btn{padding:8px 12px;font-size:14px}}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;padding:60px 0 44px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,52px);font-weight:800;line-height:1.05}
+.hero .lead{color:#dfe6ff;margin:18px 0 26px;font-size:18.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.fine{font-size:14.5px;color:#cfd9ff;margin-top:16px}
+.shot{position:relative;padding:0 0 64px}
+.shot .ui{border-radius:12px;box-shadow:0 30px 60px rgba(0,10,60,.45);border:1px solid rgba(255,255,255,.35);background:#fff}
+.shot .pg{position:absolute;width:25%;border-radius:4px;box-shadow:0 18px 40px rgba(0,10,60,.5);background:#fff}
+.shot .p1{left:-3%;bottom:0;transform:rotate(-4deg)}
+.shot .p2{right:-2%;bottom:12px;transform:rotate(3.5deg)}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}.shot{padding-bottom:40px}.shot .pg{width:30%}}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px}
+.fig b{display:block;font-size:clamp(44px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--blue-t)}
+.fig.r b{color:var(--red)}
+.fig p{margin-top:10px;color:var(--ink)}
+.src{font-size:14px;color:var(--mut);margin-top:22px}
+@media(max-width:760px){.figs{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:34px}
+.doc{margin:0}
+.doc img{border:1px solid var(--line);border-radius:6px;background:#fff;box-shadow:0 10px 26px light-dark(rgba(20,40,120,.12),rgba(0,0,0,.45));aspect-ratio:210/297;object-fit:cover;object-position:top;width:100%}
+.doc.land img{aspect-ratio:297/210}
+.doc figcaption{margin-top:14px}
+.doc figcaption p{color:var(--mut);font-size:15.5px;margin-top:6px}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gal{grid-template-columns:minmax(0,1fr)}}
+
+/* how */
+.how{background:var(--pale)}
+.how .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:center}
+.steps{list-style:none;padding:0;margin:26px 0 0;counter-reset:s}
+.steps li{position:relative;padding:0 0 22px 58px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps p{color:var(--mut);margin-top:6px}
+.how img{border-radius:12px;border:1px solid var(--line);box-shadow:0 24px 50px light-dark(rgba(20,40,120,.18),rgba(0,0,0,.5))}
+@media(max-width:900px){.how .w{grid-template-columns:minmax(0,1fr)}}
+
+/* pack */
+.pack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px;margin-top:30px;list-style:none;padding:0}
+.pack li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.pack .t{flex:none;width:54px;text-align:center;font-size:12.5px;font-weight:800;border-radius:6px;padding:5px 0;background:var(--pale);color:var(--blue-t);border:1px solid var(--line)}
+.pack p{color:var(--mut);margin:4px 0 0;font-size:15.5px}
+@media(max-width:760px){.pack{grid-template-columns:minmax(0,1fr)}}
+
+/* who */
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;font-size:15px;font-weight:500}
+.not{list-style:none;padding:0;margin:18px 0 0}
+.not li{padding:12px 0 12px 30px;border-top:1px solid var(--line);position:relative}
+.not li::before{content:"";position:absolute;left:4px;top:21px;width:12px;height:2px;background:var(--red)}
+@media(max-width:860px){.who{grid-template-columns:minmax(0,1fr)}}
+
+/* compare */
+.cmp{margin-top:30px;display:grid;gap:20px}
+.row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:center}
+.row .l b{display:block}
+.row .l span{color:var(--mut);font-size:14.5px}
+.track{position:relative;height:34px;background:var(--pale);border-radius:6px}
+.bar{position:absolute;top:0;bottom:0;border-radius:6px;background:#9fb2f5;background:light-dark(#9fb2f5,#3a4c8f);min-width:8px}
+.row.me .bar{background:var(--blue)}
+.row.me .l b{color:var(--blue-t)}
+.track i{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;font-size:14.5px;white-space:nowrap;padding-left:10px}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr);gap:6px}.track{margin-top:24px}.track i{top:-14px;left:0!important;padding-left:0;transform:translateY(-50%)}}
+
+/* price */
+.price{background:var(--blue);color:#fff}
+.price .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.price h2{color:#fff}
+.price .lead{color:#dfe6ff}
+.box{background:#fff;color:#0b1220;border-radius:14px;padding:30px;box-shadow:0 30px 60px rgba(0,10,60,.35)}
+.box .amt{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.box .amt small{font-size:18px;font-weight:600;color:#4a5368;letter-spacing:0;margin-left:8px}
+.box ul{padding-left:20px;margin:18px 0 22px}
+.box li{margin-bottom:6px}
+.box .btn{width:100%}
+.box .fine{color:#4a5368}
+@media(max-width:860px){.price .w{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq{max-width:860px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:17.5px;padding:16px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:400;font-size:24px;line-height:1;color:var(--blue-t)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:0 0 16px}
+
+/* footer & legal */
+footer{background:#0a0d18;color:#c8cfe2;padding:56px 0 40px;font-size:15px}
+footer a{color:#9fb4ff}
+footer h3{color:#fff;margin-bottom:12px}
+.legal details{border-color:#27304d}
+.legal summary{color:#fff;font-size:16.5px}
+.legal summary::after{color:#9fb4ff}
+.legal p,.legal li{color:#c8cfe2;font-size:14.5px}
+.legal ol{padding-left:20px}
+.todo{background:var(--todo);color:inherit;padding:0 4px;border-radius:3px}
+footer .todo{background:#4a3f00;color:#ffe680}
+.cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;margin-bottom:30px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation principale">
+  <div class="w">
+    <a class="brand" href="#haut" aria-label="Contrôle Serein 2027, haut de page">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 6.5v8.8c0 7.3 5 13.4 12 14.7 7-1.3 12-7.4 12-14.7V6.5z" fill="#1240e0"/><path d="m10.5 16.2 4 4 7.2-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Contrôle Serein 2027
+    </a>
+    <ul>
+      <li><a href="#contenu">Contenu</a></li>
+      <li><a href="#fonctionnement">Fonctionnement</a></li>
+      <li><a href="#prix">Prix</a></li>
+      <li><a href="#questions">Questions</a></li>
+    </ul>
+    <a class="btn b3" href="https://buy.stripe.com/4gMaEXet7cZf3jRdEQeME0S">Acheter — 49 €</a>
+  </div>
+</nav>
+
+<header class="hero" id="haut">
+  <div class="w">
+    <div>
+      <h1>Votre plan de maîtrise sanitaire et vos registres 2027, prêts avant le prochain contrôle</h1>
+      <p class="lead">Répondez à neuf étapes simples. Le générateur rédige le plan de votre établissement et produit vos registres datés de l’année, votre tableau des allergènes, six affiches et un auto-diagnostic calqué sur la grille officielle d’inspection.</p>
+      <div class="cta">
+        <a class="btn b1" href="https://buy.stripe.com/4gMaEXet7cZf3jRdEQeME0S">Acheter le kit — 49 €</a>
+        <a class="btn b2" href="#contenu">Voir les documents</a>
+      </div>
+      <p class="fine">Paiement unique · téléchargement immédiat · fonctionne sans internet · réservé aux professionnels</p>
+    </div>
+    <div class="shot">
+      <img class="ui" src="img/ui-diag.webp" width="1200" height="844" alt="Écran du générateur : auto-diagnostic avec un score de 83 % et une barre par chapitre de la grille d’inspection">
+      <img class="pg p1" src="img/doc-pms.webp" width="620" height="878" alt="Couverture d’un plan de maîtrise sanitaire généré">
+      <img class="pg p2" src="img/doc-temp.webp" width="620" height="878" alt="Registre mensuel des températures des enceintes froides">
+    </div>
+  </div>
+</header>
+
+<section aria-labelledby="t-ctrl">
+  <div class="w">
+    <h2 id="t-ctrl">Le contrôle sanitaire s’est durci, et ses résultats sont publics</h2>
+    <p class="lead">Les inspecteurs suivent une grille nationale. Ils comparent votre plan à ce qu’ils voient en cuisine et à vos registres. Un plan absent, générique ou non tenu fait partie des écarts les plus relevés.</p>
+    <div class="figs">
+      <div class="fig r"><b>1 sur 5</b><p>des restaurants contrôlés en Provence-Alpes-Côte d’Azur en 2025 a reçu une note C ou D, suivie de mesures administratives ou pénales.</p></div>
+      <div class="fig"><b>8 946</b><p>inspections réalisées en 2025 dans cette seule région par un organisme auquel l’État a délégué les contrôles.</p></div>
+      <div class="fig"><b>4 niveaux</b><p>de résultat publiés sur Alim’confiance, du « très satisfaisant » au « à corriger de manière urgente », consultables par vos clients.</p></div>
+    </div>
+    <p class="src">Sources : <a href="https://draaf.paca.agriculture.gouv.fr/IMG/pdf/delegation_des_controles_au_bureau_veritas_en_2025.pdf">DRAAF Provence-Alpes-Côte d’Azur, bilan de la délégation des contrôles en 2025</a> (restauration : 80 % de notes A ou B) ; <a href="https://www.alim-confiance.gouv.fr/">alim-confiance.gouv.fr</a>.</p>
+  </div>
+</section>
+
+<section id="contenu" aria-labelledby="t-docs" style="padding-top:20px">
+  <div class="w">
+    <h2 id="t-docs">Les documents que le générateur produit pour vous</h2>
+    <p class="lead">Tous sont faits à partir de vos réponses : vos activités, vos équipements et leurs limites, votre équipe, vos plats. Voici ceux d’un restaurant fictif, tels qu’ils sortent de l’imprimante.</p>
+    <div class="gal">
+      <figure class="doc"><img src="img/doc-pms.webp" width="620" height="878" loading="lazy" alt="Couverture du plan de maîtrise sanitaire du Bistrot Le Cerfeuil, établissement fictif"><figcaption><h3>Plan de maîtrise sanitaire</h3><p>Une vingtaine de pages : présentation, engagement de la direction, bonnes pratiques d’hygiène, plan HACCP, traçabilité, enregistrements. À relire et à signer.</p></figcaption></figure>
+      <figure class="doc"><img src="img/doc-haccp.webp" width="620" height="878" loading="lazy" alt="Page d’analyse des dangers : pour chaque étape, dangers, mesures de maîtrise, limites, surveillance et actions correctives"><figcaption><h3>Analyse des dangers HACCP</h3><p>Chaque étape de votre activité avec ses dangers, ses limites, sa surveillance et ses actions correctives. Les points déterminants sont repérés.</p></figcaption></figure>
+      <figure class="doc"><img src="img/doc-temp.webp" width="620" height="878" loading="lazy" alt="Registre des températures de janvier 2027, avec les noms des enceintes, leurs limites et les jours de fermeture grisés"><figcaption><h3>Registres datés 2027</h3><p>Températures matin et soir avec vos enceintes, réception, nettoyage, cuisson, refroidissement, huiles, non-conformités : jusqu’à vingt registres, mois par mois.</p></figcaption></figure>
+      <figure class="doc land"><img src="img/doc-all.webp" width="880" height="622" loading="lazy" alt="Tableau des allergènes : les plats en lignes, les quatorze allergènes en colonnes"><figcaption><h3>Tableau des allergènes</h3><p>Vos plats face aux quatorze allergènes réglementaires, prêt à afficher en salle et à montrer au client qui le demande.</p></figcaption></figure>
+      <figure class="doc"><img src="img/doc-poster.webp" width="620" height="878" loading="lazy" alt="Affiche d’information des clients sur les allergènes"><figcaption><h3>Six affiches</h3><p>Allergènes, origine des viandes, lavage des mains, températures, règles en cuisine, nettoyage et désinfection.</p></figcaption></figure>
+      <figure class="doc"><img src="img/doc-diag.webp" width="620" height="878" loading="lazy" alt="Rapport d’auto-diagnostic avec score par chapitre et liste d’actions"><figcaption><h3>Auto-diagnostic avant contrôle</h3><p>Quarante-trois questions dans l’ordre de la grille d’inspection, un score par chapitre et la liste de ce qu’il reste à corriger.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="fonctionnement" aria-labelledby="t-how">
+  <div class="w">
+    <div>
+      <h2 id="t-how">Trente minutes pour tout préparer, cinq minutes par jour ensuite</h2>
+      <ol class="steps">
+        <li><h3>Choisissez votre type d’établissement</h3><p>Restaurant, pizzeria, restauration rapide, food truck, traiteur, sushis, boulangerie avec snacking ou bar : activités, équipements et plan de nettoyage se préremplissent.</p></li>
+        <li><h3>Ajustez à votre réalité</h3><p>Cochez ce que vous faites vraiment, nommez vos frigos, ajoutez l’équipe, les fournisseurs et les plats. Vos réponses restent sur votre ordinateur.</p></li>
+        <li><h3>Imprimez, signez, appliquez</h3><p>Le plan, les registres des mois choisis, les affiches. Le guide pratique fourni explique la routine du quotidien et ce que vérifie l’inspecteur.</p></li>
+      </ol>
+    </div>
+    <img src="img/ui-act.webp" width="1200" height="844" loading="lazy" alt="Écran du générateur : choix des activités pratiquées, avec des cases à cocher et le menu des neuf étapes">
+  </div>
+</section>
+
+<section aria-labelledby="t-pack">
+  <div class="w">
+    <h2 id="t-pack">Ce que vous téléchargez</h2>
+    <p class="lead">Une archive de 1 Mo, à garder sur votre ordinateur. Tout fonctionne sans abonnement ni compte.</p>
+    <ul class="pack">
+      <li><span class="t">HTML</span><div><h3>Le générateur</h3><p>S’ouvre d’un double-clic dans Chrome, Edge ou Firefox, même hors connexion. Sauvegarde et reprise de vos réponses.</p></div></li>
+      <li><span class="t">PDF</span><div><h3>Guide pratique du contrôle sanitaire</h3><p>18 pages : obligations, déroulement d’un contrôle, températures, registres, allergènes, affichages, modèle de réponse à une mise en demeure.</p></div></li>
+      <li><span class="t">PDF</span><div><h3>Registres vierges</h3><p>23 pages sans date ni nom, à photocopier si vous préférez ne rien saisir.</p></div></li>
+      <li><span class="t">XLSX</span><div><h3>Registres Excel 2027</h3><p>Dates automatiques, valeurs hors limite en rouge, synthèse annuelle, allergènes et fournisseurs.</p></div></li>
+      <li><span class="t">DOCX</span><div><h3>Modèle Word du plan</h3><p>Pour ceux qui préfèrent rédiger et mettre en page eux-mêmes.</p></div></li>
+      <li><span class="t">PDF</span><div><h3>Exemple complet</h3><p>51 pages remplies pour un bistrot fictif, pour voir le résultat attendu avant de commencer.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="t-who" style="padding-top:20px">
+  <div class="w">
+    <div class="who">
+      <div>
+        <h2 id="t-who">Pour qui</h2>
+        <p class="lead">Les établissements qui cuisinent et servent sur place, à emporter ou en livraison.</p>
+        <div class="chips">
+          <span>Restaurants et brasseries</span><span>Pizzerias</span><span>Restauration rapide et snacks</span><span>Food trucks</span><span>Traiteurs</span><span>Restaurants japonais</span><span>Boulangeries avec snacking</span><span>Bars et salons de thé</span>
+        </div>
+      </div>
+      <div>
+        <h2>Ce que le kit ne fait pas</h2>
+        <ul class="not">
+          <li>Il ne remplace pas la formation en hygiène alimentaire de 14 heures, obligatoire pour au moins une personne de l’équipe.</li>
+          <li>Il ne garantit pas le résultat d’un contrôle : l’inspecteur juge ce qu’il voit, et le plan ne vaut que s’il est appliqué.</li>
+          <li>Il ne traite pas l’agrément sanitaire, nécessaire pour vendre au-delà de certains volumes à d’autres professionnels, ni les cuisines centrales de restauration collective.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-cmp" style="padding-top:20px">
+  <div class="w">
+    <h2 id="t-cmp">Ce que coûtent les autres solutions</h2>
+    <p class="lead">Fourchettes relevées en décembre 2026 sur des offres publiques en France.</p>
+    <div class="cmp" id="cmp"></div>
+  </div>
+</section>
+
+<section class="price" id="prix" aria-labelledby="t-prix">
+  <div class="w">
+    <div>
+      <h2 id="t-prix">Un prix, une fois, pour votre établissement</h2>
+      <p class="lead">Le kit est vendu aux professionnels, avec une facture au nom de votre entreprise. Vous pouvez imprimer et modifier les documents autant que nécessaire pour votre établissement.</p>
+    </div>
+    <div class="box">
+      <div class="amt">49 €<small>paiement unique</small></div>
+      <ul>
+        <li>Générateur du plan de maîtrise sanitaire et des registres</li>
+        <li>Guide pratique, registres vierges, Excel et Word</li>
+        <li>Exemple complet d’un établissement fictif</li>
+        <li>Licence pour un établissement, sans limite de durée</li>
+      </ul>
+      <a class="btn b3" href="https://buy.stripe.com/4gMaEXet7cZf3jRdEQeME0S">Acheter le kit — 49 €</a>
+      <p class="fine">Paiement sécurisé par Stripe. Téléchargement immédiat après paiement. Si le générateur ne fonctionne pas sur votre ordinateur, vous êtes remboursé dans les 14 jours.</p>
+    </div>
+  </div>
+</section>
+
+<section id="questions" aria-labelledby="t-faq">
+  <div class="w faq">
+    <h2 id="t-faq">Questions fréquentes</h2>
+    <details><summary>Le plan sera-t-il accepté lors d’un contrôle ?</summary><p>Aucun document n’est validé d’avance. L’inspecteur vérifie que votre plan décrit vraiment votre activité et qu’il est appliqué, registres à l’appui. Le générateur suit la structure attendue par l’administration et les règles en vigueur au 17 décembre 2026 ; à vous de relire, d’adapter et d’appliquer.</p></details>
+    <details><summary>Faut-il une connexion internet ou créer un compte ?</summary><p>Non. Le générateur est un fichier qui s’ouvre dans votre navigateur. Vos réponses restent sur votre ordinateur et ne sont envoyées nulle part. Un bouton permet d’en garder une sauvegarde.</p></details>
+    <details><summary>Sur quel appareil fonctionne-t-il ?</summary><p>Sur un ordinateur Windows ou Mac, avec Chrome, Edge ou Firefox. Il s’affiche aussi sur tablette, mais l’impression est plus simple depuis un ordinateur.</p></details>
+    <details><summary>Je n’ai pas suivi la formation hygiène. Le kit suffit-il ?</summary><p>Non. En restauration commerciale, au moins une personne de l’équipe doit avoir suivi la formation de 14 heures ou en être dispensée par un diplôme ou trois ans d’expérience. Le kit vous aide à appliquer ce qu’elle enseigne et le plan généré vous signale si elle manque.</p></details>
+    <details><summary>J’ai plusieurs établissements.</summary><p>La licence couvre un établissement, c’est-à-dire une adresse d’exploitation. Prenez une licence par établissement.</p></details>
+    <details><summary>Et si la réglementation change ?</summary><p>Le kit est à jour au 17 décembre 2026. Vous pouvez régénérer vos documents à tout moment, et le guide liste les textes et sites officiels à surveiller.</p></details>
+    <details><summary>Comment obtenir la facture ?</summary><p>Elle est émise automatiquement après le paiement, au nom de l’entreprise indiquée lors de la commande, et envoyée par e-mail.</p></details>
+    <details><summary>Puis-je être remboursé ?</summary><p>Le kit est un contenu numérique livré immédiatement à des professionnels. Si le générateur ne fonctionne pas sur votre ordinateur, vous êtes remboursé sur simple demande dans les 14 jours suivant l’achat.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <div class="cols">
+      <div>
+        <h3>Contrôle Serein 2027</h3>
+        <p>Une aide pratique pour rédiger et tenir les documents d’hygiène d’un établissement de restauration. Elle ne remplace ni la formation obligatoire en hygiène alimentaire, ni les textes officiels, ni les réponses de la DDPP de votre département.</p>
+        <p><a class="btn b1" href="https://buy.stripe.com/4gMaEXet7cZf3jRdEQeME0S">Acheter le kit — 49 €</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Après l’achat : répondez à votre e-mail de confirmation.</p>
+      </div>
+    </div>
+    <div class="legal">
+      <details id="mentions"><summary>Mentions légales</summary>
+        <p><b>Éditeur :</b> Carina, entrepreneur individuel (EI), Toulouse. SIRET 132 875 667 00017. Directrice de la publication : Carina.</p>
+        <p><b>Hébergement :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+        <p><b>Paiement :</b> Stripe Payments Europe, Limited (Irlande). Les données de carte sont traitées par Stripe et ne sont jamais transmises à l’éditeur.</p>
+        <p>Ce site n’utilise ni cookie, ni outil de mesure d’audience, ni publicité. Ses polices sont hébergées sur le site lui-même.</p>
+      </details>
+      <details id="cgv"><summary>Conditions générales de vente entre professionnels</summary>
+        <ol>
+          <li><b>Vendeur.</b> L’éditeur désigné dans les mentions légales.</li>
+          <li><b>Clients.</b> Les présentes conditions s’appliquent aux ventes du kit Contrôle Serein 2027 à des professionnels, personnes physiques ou morales agissant pour les besoins de leur activité, établis en France. Le kit n’est pas destiné aux consommateurs.</li>
+          <li><b>Produit.</b> Kit numérique comprenant un générateur au format HTML fonctionnant hors ligne, un guide pratique, des registres aux formats PDF et Excel, un modèle de plan au format Word et un exemple complet. Contenu à jour au 17 décembre 2026.</li>
+          <li><b>Prix.</b> 49 euros, montant total payé en une fois. Si le vendeur bénéficie de la franchise en base de TVA, la facture porte la mention « TVA non applicable, article 293 B du CGI ».</li>
+          <li><b>Commande et paiement.</b> Paiement par carte via Stripe. La commande est ferme dès la confirmation du paiement. Une facture est émise et adressée par e-mail.</li>
+          <li><b>Livraison.</b> Dès le paiement confirmé, le client est dirigé vers la page de téléchargement de l’archive du kit. Il en conserve une copie ; en cas de difficulté, il écrit au vendeur, qui lui renvoie le kit.</li>
+          <li><b>Licence.</b> Le vendeur concède au client une licence non exclusive, non transférable et sans limite de durée, pour un établissement (une adresse d’exploitation). Le client peut imprimer, modifier et transmettre les documents à son personnel et à ses conseils. La revente, la diffusion publique et l’utilisation pour d’autres établissements sont interdites.</li>
+          <li><b>Responsabilité.</b> Le kit est une aide à la rédaction et à la tenue des documents d’hygiène. Il ne remplace ni la formation obligatoire, ni les textes officiels, ni l’avis des services de contrôle. Le client, exploitant, reste responsable de la sécurité des aliments qu’il sert, de l’adaptation des documents à son activité et de leur application. La responsabilité du vendeur, si elle était engagée, est limitée au prix payé.</li>
+          <li><b>Garantie technique.</b> Si le générateur ne fonctionne pas sur l’ordinateur du client malgré l’assistance proposée, le vendeur rembourse le prix sur demande faite dans les 14 jours suivant l’achat.</li>
+          <li><b>Données personnelles.</b> Les données transmises lors de la commande (nom, entreprise, adresse, e-mail, numéro de TVA) servent à l’exécution de la vente, à la facturation et à l’assistance. Elles sont conservées pendant la durée légale de conservation des pièces comptables, soit dix ans. Le paiement est traité par Stripe selon sa propre politique de confidentialité. Le client peut exercer ses droits d’accès, de rectification et d’effacement, dans les limites légales, en écrivant au vendeur, et saisir la CNIL. Le générateur ne transmet aucune donnée.</li>
+          <li><b>Propriété intellectuelle.</b> Le kit, ses textes et sa présentation restent la propriété du vendeur. Les documents produits par le client avec le générateur lui appartiennent.</li>
+          <li><b>Droit applicable.</b> Droit français. En cas de litige, et après tentative de règlement amiable, les tribunaux du ressort du siège du vendeur sont compétents.</li>
+        </ol>
+      </details>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const rows = [
+    { l: 'Consultant pour rédiger le plan', s: 'une fois', a: 300, b: 1500, t: '300 à 1 500 €' },
+    { l: 'Logiciel HACCP en ligne', s: '20 à 80 € par mois', a: 240, b: 960, t: '240 à 960 € par an' },
+    { l: 'Modèle vierge à imprimer', s: 'non personnalisé', a: 10, b: 25, t: '10 à 25 €' },
+    { l: 'Contrôle Serein 2027', s: 'une fois, personnalisé', a: 49, b: 49, t: '49 €', me: 1 }
+  ];
+  const max = 1500;
+  const el = document.getElementById('cmp');
+  el.innerHTML = rows.map(r => {
+    const left = r.a / max * 100, w = Math.max((r.b - r.a) / max * 100, 0.6);
+    const lab = Math.min(left + w, 78);
+    return '<div class="row' + (r.me ? ' me' : '') + '"><div class="l"><b>' + r.l + '</b><span>' + r.s + '</span></div>' +
+      '<div class="track" role="img" aria-label="' + r.l + ' : ' + r.t + '"><div class="bar" style="left:' + left + '%;width:' + w + '%"></div>' +
+      '<i style="left:' + lab + '%">' + r.t + '</i></div></div>';
+  }).join('');
+}
+</script>
+</body>
+</html>
